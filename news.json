@@ -1,23 +1,73 @@
 [
   {
-    "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
-    "link": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
-    "summary": "Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence."
+    "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
+    "link": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+    "summary": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm within the Trump administration."
   },
   {
-    "title": "Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls",
-    "link": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html",
-    "summary": "Vice President JD Vance, who has deep ties to Silicon Valley, played a key role in the reinstatement of Mr. Huang as the head of Nvidia."
+    "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+    "link": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+    "summary": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training."
   },
   {
-    "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-    "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-    "summary": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity."
+    "title": "Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
+    "summary": "The New York representative announced plans to run for Senator Chuck Schumer’s seat in 2028. That leaves a void in the left wing of the presidential field."
   },
   {
-    "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down",
-    "link": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
-    "summary": "President Trump issued his threat on social media just days before funding is set to expire."
+    "title": "Democrats Want to Expand Medicaid. Here’s How Trump Made That Harder.",
+    "link": "https://www.nytimes.com/2026/12/08/us/democrats-state-medicaid-expansion-trump.html",
+    "summary": "Promises by incoming Democratic leaders in Georgia and other states to expand the program could be hampered by reduced federal funding and new work requirements."
+  },
+  {
+    "title": "San Antonio ICE Shooting Tests Texas Democrats on Immigration",
+    "link": "https://www.nytimes.com/2026/12/08/us/san-antonio-ice-shooting-texas-democrats.html",
+    "summary": "The shooting in San Antonio last week prompted outcry from Democrats and renewed attention to the limits of their ability to make immediate change."
+  },
+  {
+    "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+    "summary": "U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known."
+  },
+  {
+    "title": "U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+    "summary": "An indictment of an executive who worked on Megaspeed’s behalf is the first criminal charge since revelations of Nvidia’s chief executive’s affair with a woman suspected of being a Chinese intelligence asset."
+  },
+  {
+    "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+    "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+    "summary": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics."
+  },
+  {
+    "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+    "link": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+    "summary": "The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants."
+  },
+  {
+    "title": "In Germany, Ulrich Siegmund Is Bringing the AfD to the Cusp of Power",
+    "link": "https://www.nytimes.com/2026/09/06/world/europe/afd-germany-election-ulrich-siegmund.html",
+    "summary": "Ulrich Siegmund, 35, once sold air fresheners. Now his far-right party is the favorite to win a state election in eastern Germany on Sunday."
+  },
+  {
+    "title": "How Amanda Seyfried Decided to Play Elizabeth Holmes Again",
+    "link": "https://www.nytimes.com/2026/12/07/magazine/amanda-seyfried-elizabeth-holmes-interview.html",
+    "summary": "The actor spoke with us about the scene in “You Can See Everything” that she kept watching, her approach to playing Elizabeth Holmes and the first time she met Nathan Fielder."
+  },
+  {
+    "title": "How The New York Times Covers Supreme Court Arguments",
+    "link": "https://www.nytimes.com/2026/12/02/insider/how-reporters-cover-supreme-court-arguments.html",
+    "summary": "A limited number of journalists are allowed in the courtroom, where cameras and cellphones are banned. Here’s how they capture the arguments, the justices and the key moments for readers."
+  },
+  {
+    "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+    "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+    "summary": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday."
+  },
+  {
+    "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+    "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+    "summary": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service."
   },
   {
     "title": "Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.",
@@ -25,44 +75,19 @@
     "summary": "President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington."
   },
   {
-    "title": "Trump Team Raised Over $250 Million in His First Year From Secret Donors",
-    "link": "https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html",
-    "summary": "Over a half-billion was raised in 2025 for the Trump political operation, money that he largely spent on his failed midterms campaign."
+    "title": "Trump’s Latest Kennedy Center Vision? So Many Columns.",
+    "link": "https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html",
+    "summary": "The president’s Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture."
   },
   {
-    "title": "Haley Stevens, Democratic Outcast, Plans to Meet With Trump",
-    "link": "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html",
-    "summary": "The Michigan representative, who angered her party with a late endorsement of the Republican in her state’s Senate race, said she expected to visit the president this week at the White House."
+    "title": "Tina Brown’s Son, and Her Secret Society of Helping Autistic Adults",
+    "link": "https://www.nytimes.com/2026/12/08/style/tina-brown-son-autism.html",
+    "summary": "For decades, the famously connected editor has also privately networked to find community in New York for neurodivergent adults like her son."
   },
   {
-    "title": "The Far Right Could Take Power in a German State Today: What to Know",
-    "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
-    "summary": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him."
-  },
-  {
-    "title": "The 65 Most Stylish People of 2026",
-    "link": "https://www.nytimes.com/2026/12/07/style/most-stylish-people-2026.html",
-    "summary": "These actors, musicians, athletes and, yes, even astronauts told a story about how people got dressed this year."
-  },
-  {
-    "title": "Low Back Pain Hits Women Harder Than Men. But Why?",
-    "link": "https://www.nytimes.com/2026/12/07/well/back-pain-disability-women.html",
-    "summary": "A new study examines the unique issues that can lead women to develop back pain, which is the leading cause of disability worldwide."
-  },
-  {
-    "title": "A Gentle Yoga Routine for Low Back Pain",
-    "link": "https://www.nytimes.com/2025/06/16/well/move/yoga-poses-low-back-pain.html",
-    "summary": "Movement can be an effective treatment for back pain. Try these beginner-friendly poses to get started."
-  },
-  {
-    "title": "The Women Who Built Japan’s Economy Now Struggle to Get By",
-    "link": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
-    "summary": "Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious."
-  },
-  {
-    "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
-    "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-    "summary": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others."
+    "title": "Why Even College-Educated Workers Are Falling Behind",
+    "link": "https://www.nytimes.com/2026/12/07/upshot/college-educated-workers-falling-behind.html",
+    "summary": "An analysis of census data shows how the promise of a good life has waned for more college graduates, turning them into a new political force."
   },
   {
     "title": "NASA’s Roman Telescope Delivers Its Jaw-Dropping First Images",
@@ -70,33 +95,28 @@
     "summary": "Colorful cosmic clouds, bright stars and distant galaxies are just a few of the telescope’s initial sights."
   },
   {
-    "title": "Watch a Chinese Spacecraft Scoop Up Bits of an Asteroid",
-    "link": "https://www.nytimes.com/2026/12/07/science/china-asteroid-sample-tianwen.html",
-    "summary": "China is now the third country after Japan and the United States to boop a space rock and pick up pristine pieces to send to Earth."
+    "title": "If This Planet Has Life, It May Be Close Enough to Visit",
+    "link": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html",
+    "summary": "Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission."
   },
   {
-    "title": "The Hospital Discharged a Woman in Labor. She Gave Birth in an Uber.",
-    "link": "https://www.nytimes.com/2026/12/07/nyregion/hospital-turmoil-doctor-fired-citations.html",
-    "summary": "St. John’s Episcopal Hospital in Queens was facing allegations of mismanagement and dysfunction before an obstetrician was fired for a series of errors."
+    "title": "The Great Capitulation Is Over. The Great Forgetting Has Begun.",
+    "link": "https://www.nytimes.com/2026/12/08/opinion/trump-elites-accountability.html",
+    "summary": "A short memory can be surprisingly convenient."
   },
   {
-    "title": "After Years of Supporting Doctor-Assisted Death, Diane Rehm Plans Her Own",
-    "link": "https://www.nytimes.com/2026/12/07/health/diane-rehm-npr-medically-assisted-death.html",
-    "summary": "The former public radio host, a longtime advocate for laws allowing people to end their lives with a physician’s help, said she received a terminal cancer diagnosis last month."
+    "title": "Blame Howard Lutnick",
+    "link": "https://www.nytimes.com/2026/12/08/opinion/howard-lutnick-ai-race.html",
+    "summary": "Export controls don’t work unless you enforce them."
   },
   {
-    "title": "‘Living With a Visionary’: They Were Married for Decades. Then the Hallucinations Began.",
-    "link": "https://www.nytimes.com/2026/11/10/opinion/living-with-a-visionary-parkinsons-animation.html",
-    "summary": "After 50 years of marriage, John Matthias found himself caring for his wife, an art curator grappling with Parkinson’s."
+    "title": "The Best Performances",
+    "link": "https://www.nytimes.com/2026/12/08/briefing/the-best-performances.html",
+    "summary": "Who made our critic’s list?"
   },
   {
-    "title": "So Your Flight Got Canceled. Be Grateful.",
-    "link": "https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html",
-    "summary": "Small economic crises often enable policymakers and investors to avoid bigger disasters."
-  },
-  {
-    "title": "It Was a Quiet Night in an Arkansas Town. Then Came the Tornado.",
-    "link": "https://www.nytimes.com/2026/12/07/us/siloam-springs-tornado-arkansas.html",
-    "summary": "After the Sunday storm ravaged one man’s home in Siloam Springs, he had to rely on memory to reach safety. More than 30 people were hurt, and dozens were displaced."
+    "title": "New Images of Attack Satellite Highlight China’s Rapid Space Advances",
+    "link": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html",
+    "summary": "China used the satellite to intercept a ballistic missile as Beijing catches up with the United States."
   }
 ]

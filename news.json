@@ -1,13 +1,18 @@
 [
   {
-    "title": "Jacky Liang’s Immigrant Story Resonates for Funeral Mourners",
-    "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html",
-    "summary": "The Chinese chef’s funeral drew a diverse crowd, a reflection of the anger and grief that have followed his death."
+    "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
+    "link": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
+    "summary": "Prosecutors had sought a life sentence after Mr. Mangione pleaded guilty to a federal stalking charge. He still faces a murder trial in state court in February."
   },
   {
-    "title": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
-    "link": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
-    "summary": "Organizers hoped for 30 rallies to call for justice in the killing of Mr. Liang, a Chinese immigrant chef. They got more than 100, all over the country."
+    "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+    "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+    "summary": "New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad."
+  },
+  {
+    "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+    "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+    "summary": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal."
   },
   {
     "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
@@ -20,14 +25,24 @@
     "summary": "After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight."
   },
   {
-    "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
-    "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
-    "summary": "Senators Mark Warner and Tom Cotton are seeking seven years of records to figure out how advanced Nvidia chips ended up in the country."
+    "title": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him",
+    "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
+    "summary": "Hundreds of mourners joined family and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack."
+  },
+  {
+    "title": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
+    "link": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
+    "summary": "Organizers hoped for 30 rallies to call for justice in the killing of Mr. Liang, a Chinese immigrant chef. They got more than 100, all over the country."
   },
   {
     "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
     "link": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
     "summary": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors."
+  },
+  {
+    "title": "Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs",
+    "link": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
+    "summary": "Representative Hakeem Jeffries, the incoming speaker, said his party’s first three bills will roll back Medicaid cuts, repeal President Trump’s tariffs and direct him to end the war."
   },
   {
     "title": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
@@ -40,39 +55,29 @@
     "summary": "Chefs and owners have long wondered about the guide’s secret practices. Former employees shed some light."
   },
   {
-    "title": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
-    "link": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html",
-    "summary": "Arbitration firms earn billions settling medical billing disputes. They ignore federal rules and systematically favor doctors, The Times found."
+    "title": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
+    "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
+    "summary": "During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense."
   },
   {
-    "title": "Five Stunning Prices Approved by Medical Arbitrators",
-    "link": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
-    "summary": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show."
+    "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+    "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+    "summary": "The State Department is pushing through the offensive weapons sales over Democrats’ objections, leaving Congress little time to intervene before the new session begins."
+  },
+  {
+    "title": "Judge Scolds Justice Dept. for Delaying Admission of Failure to Indict Comey",
+    "link": "https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html",
+    "summary": "A federal judge’s opinion on Friday was the latest twist in an embarrassing saga for the Justice Department, which sought to charge the former F.B.I. director with leaking secret information."
+  },
+  {
+    "title": "Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges",
+    "link": "https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html",
+    "summary": "The U.S. Special Forces officer had argued that he used public information, not classified briefings, in betting on Nicolás Maduro’s ouster from Venezuela."
   },
   {
     "title": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
     "link": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
     "summary": "France’s civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way."
-  },
-  {
-    "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-    "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-    "summary": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt."
-  },
-  {
-    "title": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
-    "link": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
-    "summary": "The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely out-earn it."
-  },
-  {
-    "title": "‘Dune’ Recap: What to Remember Before ‘Dune: Part Three’",
-    "link": "https://www.nytimes.com/2026/12/18/movies/dune-part-three-recap.html",
-    "summary": "Paul Atreides is now emperor, there’s a holy war underway and — wait, why did Chani leave, again?"
-  },
-  {
-    "title": "The 6 Onscreen Moments That Made (and Nearly Broke) Marvel",
-    "link": "https://www.nytimes.com/2026/12/16/arts/marvel-mcu-moments-doomsday.html",
-    "summary": "The biggest battles, the most egregious crossovers and the other defining turning points in pop culture’s most sprawling and successful universe."
   },
   {
     "title": "For Trump, the Reckoning Is Almost Here",
@@ -85,8 +90,8 @@
     "summary": "With the rise of A.I., scientists can no longer afford to ignore the growing problems that have plagued research for decades."
   },
   {
-    "title": "Sinkhole in Brooklyn Leads to Evacuations and Subway Delays After Water Main Break",
-    "link": "https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-main-break.html",
-    "summary": "The sinkhole opened up after a water main break around 3 a.m. Friday in Sunset Park."
+    "title": "Thousands of Artworks Suspected as Forgeries Seized in Europe",
+    "link": "https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html",
+    "summary": "Three European countries are investigating a network suspected of forging works by Picasso, Salvador Dalí and Henri Matisse."
   }
 ]

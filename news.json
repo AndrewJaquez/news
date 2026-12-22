@@ -1,23 +1,58 @@
 [
   {
+    "title": "Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates",
+    "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html",
+    "summary": "The president’s criminal justice policies have helped many inmates. But his clemency decisions have favored the wealthy and well-connected."
+  },
+  {
+    "title": "Thousands of Legal Immigrants Are Losing U.S. Health Insurance",
+    "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+    "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care."
+  },
+  {
+    "title": "Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane",
+    "link": "https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html",
+    "summary": "A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards."
+  },
+  {
+    "title": "Red Cross Wants White House Meeting Over Sale of D.C. Headquarters",
+    "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
+    "summary": "The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for $25 million."
+  },
+  {
+    "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+    "link": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+    "summary": "Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology."
+  },
+  {
     "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
     "link": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
     "summary": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models."
   },
   {
-    "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-    "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-    "summary": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected."
+    "title": "NYT Reporter on Working With Cornell Students Covering Rape Allegations",
+    "link": "https://www.nytimes.com/2026/12/22/insider/cornell-rape-investigation-reporting.html",
+    "summary": "A New York Times reporter joined student journalists at The Cornell Daily Sun to cover campus reaction to an investigation that drew national attention."
   },
   {
-    "title": "A.I. Is Slowing the Hiring of Young Workers",
-    "link": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-    "summary": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced."
+    "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+    "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+    "summary": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a steelworks that has become a target for Russia’s economic warfare."
   },
   {
-    "title": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
-    "link": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
-    "summary": "Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up."
+    "title": "Ukraine’s Etsy Artisans Make Wedding Keepsakes Under Fire",
+    "link": "https://www.nytimes.com/2026/12/22/style/ukraine-etsy-sellers-wedding-shops.html",
+    "summary": "In the past few years, thousands of entrepreneurs have taken to the platform to sell bespoke decorations, veils, invites and more."
+  },
+  {
+    "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+    "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+    "summary": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine."
+  },
+  {
+    "title": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
+    "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+    "summary": "The face-to-face meeting in at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel."
   },
   {
     "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
@@ -25,68 +60,33 @@
     "summary": "In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired."
   },
   {
-    "title": "Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military",
-    "link": "https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html",
-    "summary": "Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”"
+    "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
+    "link": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
+    "summary": "Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations."
   },
   {
-    "title": "In This U.S. Boat Strike, a Rare Case of Survivors",
-    "link": "https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html",
-    "summary": "Three men were pulled out of the sea. But Colombia’s description of the events differs from the U.S. version."
+    "title": "Santa’s Wonderland: What It Takes for Texas to Build a Christmas Theme Park",
+    "link": "https://www.nytimes.com/2026/12/22/us/santas-wonderland-texas-christmas-park.html",
+    "summary": "At Santa’s Wonderland in College Station, Texas, snow falls in 75-degree weather and four Santas take great care to look like one."
   },
   {
-    "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
-    "link": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
-    "summary": "In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio."
+    "title": "Have Yourself a Mall-y Christmas",
+    "link": "https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html",
+    "summary": "In scenes reminiscent of the 1980s, crowds have returned to the mall this holiday season. “I’m not a fan of buying online,” one shopper said."
   },
   {
-    "title": "Switched at Birth, They Are Forging an Uneasy Partnership",
-    "link": "https://www.nytimes.com/2026/12/21/us/north-dakota-hospital-switched-birth-lawsuit.html",
-    "summary": "Kyle Bylin and Jeremy Morrison are suing the North Dakota hospital where they were switched as newborns in 1988 while navigating a delicate relationship with each other and the past."
+    "title": "Why I’m Not an A.I. Doomer",
+    "link": "https://www.nytimes.com/2026/12/22/opinion/ai-jobs-innovation.html",
+    "summary": "Artificial intelligence will come with difficult disruptions, but it will also open bright possibilities."
   },
   {
-    "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
-    "link": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
-    "summary": "The universe is brimming with unanswered questions. Trying to solve them could reveal profound truths about the nature of reality and our place in it."
+    "title": "A Philosophy of Attention That Is Changing How I Live",
+    "link": "https://www.nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html",
+    "summary": "The writer Meghan O’Gieblyn discusses the works of Iris Murdoch and Simone Weil, and how turning our minds toward beauty and “the good” can transform us."
   },
   {
-    "title": "The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?",
-    "link": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
-    "summary": "Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea."
-  },
-  {
-    "title": "Sports Law Seen as Imperfect Solution to College Athletics Problems",
-    "link": "https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html",
-    "summary": "The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related problems."
-  },
-  {
-    "title": "Hampshire College Closes Down After a Final, Emotional Commencement",
-    "link": "https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html",
-    "summary": "The cheeky, renegade spirit of the college, created in 1970 as an ambitious experiment in self-directed learning, remained alive and well on Friday, when its last students graduated."
-  },
-  {
-    "title": "They Warned Other Immigrants About ICE. Then They Were Detained.",
-    "link": "https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html",
-    "summary": "Three undocumented immigrants on Long Island used social media to warn others when federal agents were close. It made them targets, too."
-  },
-  {
-    "title": "Students Solve Cold Case, Finding New York Artist Missing Since 2023",
-    "link": "https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html",
-    "summary": "Using dispatch logs, topographical maps and an unexpected cell-tower ping, college students from an unsolved-case class found Gabrielle Becker’s remains in the Catskill Mountains."
-  },
-  {
-    "title": "Snow and Rain Could Snarl Christmas Travel for Millions Across the U.S. This Week",
-    "link": "https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html",
-    "summary": "Christmas week kicks off with snow and rain in the Pacific Northwest. An East Coast storm could cause delays."
-  },
-  {
-    "title": "Storm in Seattle Strands Travelers Leaves Nearly 300,000 Without Power",
-    "link": "https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html",
-    "summary": "An unexpectedly heavy pre-Christmas snowstorm brought Seattle-Tacoma International Airport to a standstill, forcing hundreds of flight cancellations and delays."
-  },
-  {
-    "title": "‘They’re Here’ and the Year the People of Minneapolis Saved America",
-    "link": "https://www.nytimes.com/2026/12/21/opinion/minneapolis-ice-theyre-here-documentary.html",
-    "summary": "Watching the new documentary ‘They’re Here’ is a reminder of how far America has traveled in 2026, from true dread to the beginnings of hope."
+    "title": "War Stories",
+    "link": "https://www.nytimes.com/2026/12/22/briefing/trump-hegseth-military.html",
+    "summary": "What went wrong with President Trump’s foreign policy?"
   }
 ]

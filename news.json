@@ -1,18 +1,8 @@
 [
   {
-    "title": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
-    "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
-    "summary": "President Trump and Prime Minister Gadi Eisenkot of Israel projected a united front after their first meeting, with the president warning that Tehran would face consequences if it did not “behave.”"
-  },
-  {
-    "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-    "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-    "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump."
-  },
-  {
-    "title": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
-    "link": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
-    "summary": "Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are yearning for a fresh start."
+    "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+    "link": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
+    "summary": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands."
   },
   {
     "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
@@ -25,29 +15,49 @@
     "summary": "In movies like “High Plains Drifter,” “Flags of Our Fathers” and “Letters From Iwo Jima,” he challenged a Hollywood history filled with mischaracterizations."
   },
   {
-    "title": "Clint Eastwood Movies to Stream: ‘Dirty Harry,’ ‘Unforgiven’ and Much More",
-    "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-streaming.html",
-    "summary": "Tough guy or tender, killer or cop, Eastwood left us with so many starring roles and evolving directorial approaches as he grew up along with Hollywood."
+    "title": "How Clint Eastwood Navigated Hollywood as a Conservative",
+    "link": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-politics-conservative-hollywood.html",
+    "summary": "The actor and director was, by his own admission, something of a rarity in the industry in which he saw sustained success like few others."
   },
   {
-    "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-    "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-    "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise."
+    "title": "Steven Spielberg, Morgan Freeman and Others Remember Clint Eastwood",
+    "link": "https://www.nytimes.com/2026/12/23/arts/clint-eastwood-death-celebrity-tributes-reactions.html",
+    "summary": "Some of Hollywood’s biggest stars praised the actor, who died on Tuesday at 96, for his long and varied career as well as for his friendship."
   },
   {
-    "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-    "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-    "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies."
+    "title": "The Subtle Choreography of the Vigilant Subway Rider",
+    "link": "https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html",
+    "summary": "The fatal beating of Liang Jiecai on a New York subway platform has prompted some commuters to take new precautions in order to feel safe."
   },
   {
-    "title": "How a Tiny Chip Became America’s Biggest Weapon",
-    "link": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
-    "summary": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chip makers rely on a global supply chain."
+    "title": "How Safe Is the Subway? Here’s What the Data Shows.",
+    "link": "https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-crime-safety-data.html",
+    "summary": "Murders and felony assaults in the New York subway system are up this year and continue to unsettle riders. Overall, major crimes on the subway have been trending down since 2018."
   },
   {
-    "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
-    "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
-    "summary": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal."
+    "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
+    "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+    "summary": "The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia."
+  },
+  {
+    "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+    "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+    "summary": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital."
+  },
+  {
+    "title": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+    "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+    "summary": "President Trump and Prime Minister Gadi Eisenkot of Israel projected a united front after their first meeting, with the president warning that Tehran would face consequences if it did not “behave.”"
+  },
+  {
+    "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+    "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+    "summary": "Prime Minister Gadi Eisenkot’s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu."
+  },
+  {
+    "title": "What to Know About the Anti-Government Protests in Israel",
+    "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+    "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent."
   },
   {
     "title": "In Congress, Trump’s Republican Trifecta Limps to the Finish",
@@ -55,73 +65,48 @@
     "summary": "Congress departed this week chastened by a midterm rebuke from voters that cost Republicans their majorities, after two years spent ceding legislative power to Mr. Trump."
   },
   {
-    "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-    "link": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
-    "summary": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet."
+    "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+    "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
+    "summary": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal."
   },
   {
-    "title": "The 26 Coolest Scientific Achievements of 2026",
-    "link": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
-    "summary": "A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year."
+    "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
+    "link": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
+    "summary": "An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates."
   },
   {
-    "title": "‘Tripledemic’ of Flu, Covid and R.S.V. Threatens Americans This Winter",
-    "link": "https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html",
-    "summary": "The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines."
+    "title": "Napa 84-Year-Old Could Lose His ‘Christmas Tree House’",
+    "link": "https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html",
+    "summary": "Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern California city."
   },
   {
-    "title": "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status",
-    "link": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html",
-    "summary": "The plan, which could take years to achieve, includes boosting vaccination rates and restoring trust in public health."
+    "title": "Season’s Greetings! With an Assist From A.I.",
+    "link": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
+    "summary": "This year, many people turned to chatbots for help with an annual holiday ritual."
   },
   {
-    "title": "What to Know About the Mysterious New MERS Cases in China",
-    "link": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
-    "summary": "Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others."
+    "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
+    "link": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
+    "summary": "It will probably be a damp holiday for many, especially on the East Coast, forecasters said."
   },
   {
-    "title": "William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98",
-    "link": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html",
-    "summary": "A Pulitzer Prize-winner, he wrote often of his hometown, Albany, N.Y., elevating its status on the nation’s literary map."
+    "title": "Regrets, Republicans Have a Few",
+    "link": "https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html",
+    "summary": "For their fealty to Mr. Trump, they gained nothing."
   },
   {
-    "title": "William Kennedy: An Appreciation",
-    "link": "https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html",
-    "summary": "With his passing, much of the city’s unofficial barroom and back-street history passes along with him."
+    "title": "Don’t Use Your Phone Speakers in Public",
+    "link": "https://www.nytimes.com/2026/12/23/opinion/phone-speaker-tiktok-loud-headphones.html",
+    "summary": "Americans once banded together to attack secondhand smoke. Now, we must do the same to those who blast noise from their phones without headphones."
   },
   {
-    "title": "Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption",
-    "link": "https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html",
-    "summary": "Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022."
+    "title": "Sales Report",
+    "link": "https://www.nytimes.com/2026/12/23/briefing/holiday-shopping.html",
+    "summary": "We look at how much Americans are spending this holiday season."
   },
   {
-    "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-    "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-    "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods."
-  },
-  {
-    "title": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
-    "link": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
-    "summary": "Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation."
-  },
-  {
-    "title": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
-    "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
-    "summary": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries."
-  },
-  {
-    "title": "Sometimes Trump Tells the Truth",
-    "link": "https://www.nytimes.com/2026/12/22/opinion/trump-crypto-corruption.html",
-    "summary": "The president “likes deals where he can’t lose.”"
-  },
-  {
-    "title": "What Medieval Monks Can Teach Us About A.I.",
-    "link": "https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html",
-    "summary": "Medieval wisdom can help us make thoughtful choices about what we allow to fill our inner lives."
-  },
-  {
-    "title": "SpaceX Completes First ‘Double Catch’ of Starship and Super Heavy Booster",
-    "link": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html",
-    "summary": "Both parts of the giant rocket returned to the launchpad in Texas, a significant step in the company’s quest for fully reusable spacecraft."
+    "title": "Police Use of Force on Students Surges in Houston School District",
+    "link": "https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html",
+    "summary": "The largest school district police agency in the state has robust rules on physical force, but officers have not always followed them, records show."
   }
 ]

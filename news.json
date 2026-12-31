@@ -1,8 +1,28 @@
 [
   {
+    "title": "Trump Weighs New Round of Major Strikes Against Iran",
+    "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+    "summary": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear."
+  },
+  {
     "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
     "link": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
     "summary": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024."
+  },
+  {
+    "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+    "link": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
+    "summary": "Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later."
+  },
+  {
+    "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
+    "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+    "summary": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow in California."
+  },
+  {
+    "title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
+    "link": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
+    "summary": "Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts."
   },
   {
     "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
@@ -15,29 +35,19 @@
     "summary": "Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach."
   },
   {
-    "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
-    "link": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
-    "summary": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced."
-  },
-  {
-    "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
-    "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
-    "summary": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow."
-  },
-  {
-    "title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
-    "link": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
-    "summary": "Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts."
-  },
-  {
     "title": "12 Trend Predictions for Life in 2027",
     "link": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
     "summary": "What we’ll eat, wear and worry about next year."
   },
   {
-    "title": "A.I. Threatens Encryption Standards in Wide Use by Businesses, N.S.A. Warns",
+    "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
+    "link": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
+    "summary": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced."
+  },
+  {
+    "title": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
     "link": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
-    "summary": "The unusual announcement added detail and urgency to a series of recent warnings. The standards at risk include some used by messaging apps, web browsing, online banking and cryptocurrency."
+    "summary": "Without security upgrades, officials fear, hackers could soon use A.I. to crack weaker encryption to steal secrets and siphon cash."
   },
   {
     "title": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
@@ -45,14 +55,14 @@
     "summary": "The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died."
   },
   {
-    "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
-    "link": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
-    "summary": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas."
+    "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+    "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "summary": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off."
   },
   {
-    "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-    "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-    "summary": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say."
+    "title": "Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest",
+    "link": "https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html",
+    "summary": "An audio recording of an F.B.I. interview reveals that Mr. Kohberger analyzed the 2022 killings with his family, and his sisters debated whether he was involved."
   },
   {
     "title": "Searching for Meaning in a ‘Biological Age Test’",
@@ -75,13 +85,8 @@
     "summary": "The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores."
   },
   {
-    "title": "The Year in Photos",
-    "link": "https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html",
-    "summary": "We look back on some of the best images captured by Times photojournalists."
-  },
-  {
-    "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
-    "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
-    "summary": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil."
+    "title": "How a Reunion of Actors From ‘The Wire’ Led to a Social Media Firestorm",
+    "link": "https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html",
+    "summary": "Four members of the fourth season cast of the acclaimed HBO series staged a 20th anniversary photo shoot at a Harlem brownstone. Here’s what we know about what happened next."
   }
 ]
